@@ -1,0 +1,20 @@
+{
+  "watch": ["app.js", "*.js"],
+  "ignore": [
+    "node_modules/*",
+    "auth_info_baileys/*",
+    "logs/*",
+    "*.log",
+    ".git/*",
+    "*.md",
+    ".env*",
+    "package*.json"
+  ],
+  "ext": "js,json",
+  "delay": 1000,
+  "verbose": false,
+  "restartable": "rs",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
